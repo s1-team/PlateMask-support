@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="PlateMask for iOS privacy policy and support. PlateMask iOS 应用隐私政策与支持。">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>PlateMask — 隐私政策与支持 / Privacy and Support</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #fafaf8;
+      --surface: #ffffff;
+      --text: #1c2321;
+      --muted: #52605b;
+      --line: #dce2de;
+      --accent: #125e50;
+      --accent-contrast: #ffffff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121715;
+        --surface: #1a211e;
+        --text: #edf2ef;
+        --muted: #b0bdb7;
+        --line: #303c36;
+        --accent: #86d8bf;
+        --accent-contrast: #10231d;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; scroll-padding-top: 1rem; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+      font-size: 1.0625rem;
+      line-height: 1.75;
+      overflow-wrap: break-word;
+    }
+    .wrap { width: min(100% - 2.5rem, 46rem); margin: 0 auto; }
+    header { border-bottom: 1px solid var(--line); }
+    .bar, nav, .languages { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.25rem; }
+    .bar { justify-content: space-between; padding-block: 1.1rem; }
+    .brand { color: var(--text); font-weight: 750; font-size: 1.15rem; text-decoration: none; letter-spacing: -.02em; }
+    nav { font-size: .95rem; }
+    a { color: var(--accent); text-underline-offset: .18em; }
+    a:hover { text-decoration-thickness: .14em; }
+    a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; border-radius: 3px; }
+    main { padding-block: 3.5rem; }
+    h1, h2, h3 { line-height: 1.3; letter-spacing: -.015em; }
+    h1 { font-size: clamp(2rem, 6vw, 3.25rem); margin: 0 0 1rem; }
+    h2 { font-size: 1.65rem; margin: 0 0 1.25rem; }
+    h3 { font-size: 1.15rem; margin: 2rem 0 .6rem; }
+    p { margin: 0 0 1rem; }
+    .muted { color: var(--muted); }
+    .lead { font-size: 1.2rem; }
+    .languages { margin: 1.5rem 0 2.5rem; }
+    .languages a { border: 1px solid var(--line); border-radius: 999px; padding: .3rem 1rem; text-decoration: none; background: var(--surface); }
+    .language + .language { border-top: 1px solid var(--line); margin-top: 3rem; padding-top: 3rem; }
+    .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 2.5rem; }
+    .card { display: block; padding: 1.5rem; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; text-decoration: none; color: var(--text); }
+    .card:hover { border-color: var(--accent); }
+    .card h2 { font-size: 1.25rem; margin-bottom: .75rem; color: var(--accent); }
+    .card p { margin: 0 0 .35rem; color: var(--muted); font-size: 1rem; }
+    .contact { padding: 1.35rem; margin-top: 1.25rem; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
+    .contact p:last-child { margin-bottom: 0; }
+    .button { display: inline-block; padding: .65rem 1.1rem; margin-bottom: 1rem; border-radius: 9px; background: var(--accent); color: var(--accent-contrast); font-weight: 650; text-decoration: none; }
+    .small { font-size: .92rem; color: var(--muted); }
+    footer { border-top: 1px solid var(--line); padding-block: 1.5rem 2rem; color: var(--muted); font-size: .9rem; }
+    footer .bar { padding-block: 0; }
+    @media (max-width: 600px) {
+      .wrap { width: min(100% - 2rem, 46rem); }
+      main { padding-block: 2.25rem; }
+      .cards { grid-template-columns: 1fr; }
+      .contact { padding: 1rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="index.html">PlateMask</a>
+      <nav aria-label="主导航 / Main navigation">
+        <a href="privacy.html">隐私政策 / Privacy</a>
+        <a href="support.html">支持 / Support</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+
+    <h1>PlateMask</h1>
+    <p class="lead" lang="zh-Hans">在手机上处理汽车照片中的车牌，无需联网。所有照片均在你的设备本地处理。</p>
+    <p class="lead" lang="en">Mask license plates in your car photos, even offline. PlateMask processes every photo locally on your device.</p>
+    <div class="cards">
+      <a class="card" href="privacy.html">
+        <h2>隐私政策<br><span lang="en">Privacy Policy</span></h2>
+        <p lang="zh-Hans">了解 PlateMask 如何处理你的照片和数据。</p>
+        <p lang="en">Learn how PlateMask handles your photos and data.</p>
+      </a>
+      <a class="card" href="support.html">
+        <h2>支持与反馈<br><span lang="en">Support</span></h2>
+        <p lang="zh-Hans">查看常见问题、报告问题或提出建议。</p>
+        <p lang="en">Find answers, report a problem, or suggest a feature.</p>
+      </a>
+    </div>
+
+  </main>
+  <footer>
+    <div class="wrap bar">
+      <span>PlateMask for iOS</span>
+      <nav aria-label="页脚导航 / Footer navigation">
+        <a href="index.html">首页 / Home</a>
+        <a href="privacy.html">隐私政策 / Privacy</a>
+        <a href="support.html">支持 / Support</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
